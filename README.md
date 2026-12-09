@@ -1,6 +1,4 @@
-- 👋 Hi, I’m @zachcust
-- 👀 I’m interested in music, computer science, and mathematics
-- 🌱 I’m currently learning python, and will eventually start to learn linux
+student @ university of surrey
 
 
 <!---
